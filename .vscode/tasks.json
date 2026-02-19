@@ -1,0 +1,139 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Render Low Quality",
+      "type": "shell",
+      "command": "manim",
+      "args": [
+        "-ql",
+        "${file}",
+        "${input:sceneName}"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Render Medium Quality",
+      "type": "shell",
+      "command": "manim",
+      "args": [
+        "-qm",
+        "${file}",
+        "${input:sceneName}"
+      ],
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Render High Quality",
+      "type": "shell",
+      "command": "manim",
+      "args": [
+        "-qh",
+        "${file}",
+        "${input:sceneName}"
+      ],
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Render 4K Quality",
+      "type": "shell",
+      "command": "manim",
+      "args": [
+        "-qk",
+        "${file}",
+        "${input:sceneName}"
+      ],
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Render All Scenes (Low Quality)",
+      "type": "shell",
+      "command": "manim",
+      "args": [
+        "-ql",
+        "${file}"
+      ],
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Render All Scenes (High Quality)",
+      "type": "shell",
+      "command": "manim",
+      "args": [
+        "-qh",
+        "${file}"
+      ],
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Save Last Frame",
+      "type": "shell",
+      "command": "manim",
+      "args": [
+        "-sqh",
+        "${file}",
+        "${input:sceneName}"
+      ],
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Show Config",
+      "type": "shell",
+      "command": "manim",
+      "args": [
+        "cfg",
+        "show"
+      ],
+      "presentation": {
+        "reveal": "always"
+      },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "sceneName",
+      "type": "promptString",
+      "description": "Scene name to render",
+      "default": "MyScene"
+    }
+  ]
+}

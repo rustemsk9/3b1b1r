@@ -1,0 +1,78 @@
+# Custom Manim Configuration Example
+# This file shows two different configuration options for custom_config.yml
+# Choose the option that matches your setup
+
+# ============================================================================
+# OPTION 1: Linux/Docker Setup (recommended for development in containers)
+# ============================================================================
+# Uncomment this section and copy to custom_config.yml if using Linux/Docker
+#
+# directories:
+#   mirror_module_path: True
+#   removed_mirror_prefix: "/home/manimuser/manim/3b1b/"
+#   base: "/home/manimuser/manim/3b1b/output"
+#   subdirs:
+#     raster_images: "images/raster"
+#     vector_images: "images/vector"
+#     three_d_models: "images/models"
+#     pi_creature_images: "images/pi_creature/svg"
+#     downloads: "manim_downloads"
+#     # Use the default value for the rest
+# universal_import_line: "from manim_imports_ext import *"
+# window:
+#   position_string: UR
+#   monitor_index: 0
+#   full_screen: False
+# camera:
+#   resolution: (1920, 1080)
+#   background_color: "#000000"
+#   fps: 30
+#   background_opacity: 1.0
+# file_writer:
+#   saturation: 1.5
+# text:
+#   font: "CMU Serif"
+#   alignment: "CENTER"
+# tex:
+#   template: "default"
+# embed:
+#   autoreload: True
+# ignore_manimlib_modules_on_reload: True
+
+
+# ============================================================================
+# OPTION 2: macOS Setup (original configuration)
+# ============================================================================
+# Uncomment this section and copy to custom_config.yml if using macOS
+#
+# directories:
+#   mirror_module_path: True
+#   removed_mirror_prefix: "/Users/123qwe/projects/manim/3b1b/"
+#   base: "/Users/123qwe/projects/manim/3b1b/output"
+#   subdirs:
+#     raster_images: "images/raster"
+#     vector_images: "images/vector"
+#     three_d_models: "images/models"
+#     pi_creature_images: "images/pi_creature/svg"
+#     downloads: "manim_downloads"
+#     # Use the default value for the rest
+# universal_import_line: "from manim_imports_ext import *"
+# window:
+#   position_string: UR
+#   monitor_index: 0
+#   full_screen: False
+# camera:
+#   resolution: (1920, 1080)
+#   background_color: "#000000"
+#   fps: 30
+#   background_opacity: 1.0
+# file_writer:
+#   saturation: 1.5
+# text:
+#   font: "CMU Serif"
+#   alignment: "CENTER"
+# tex:
+#   template: "default"
+# embed:
+#   autoreload: True
+# ignore_manimlib_modules_on_reload: True

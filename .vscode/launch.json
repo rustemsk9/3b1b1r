@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Current File",
+      "type": "python",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Manim: Render Scene (Low Quality)",
+      "type": "python",
+      "request": "launch",
+      "module": "manim",
+      "args": [
+        "-ql",
+        "${file}",
+        "${input:sceneName}"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Manim: Render Scene (High Quality)",
+      "type": "python",
+      "request": "launch",
+      "module": "manim",
+      "args": [
+        "-qh",
+        "${file}",
+        "${input:sceneName}"
+      ],
+      "console": "integratedTerminal"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "sceneName",
+      "type": "promptString",
+      "description": "Scene name to render",
+      "default": "MyScene"
+    }
+  ]
+}

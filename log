@@ -1,0 +1,12 @@
+docker build \
+    --build-arg MANIM_PASS="sqrt" \
+  -t my_manim_image .
+
+
+  docker run -d \
+    -p 2727:2727 \
+    --name manim_container \
+    my_manim_image
+
+
+docker run -d -p 2727:2727 manim-ssh
